@@ -103,7 +103,7 @@ class Settings:
                 raise SettingsError(
                     f"指定的后端程序不存在：{path}\n"
                     "请重新编译后端，或修正 settings.json 的 collector_exe。\n"
-                    "编译步骤见 README「第 4 步：编译 C++ 后端」。"
+                    "编译步骤见 README「第 3 步：编译 C++ 后端」。"
                 )
             return path
         for rel in EXE_CANDIDATES:
@@ -112,7 +112,7 @@ class Settings:
                 return path
         raise SettingsError(
             "找不到后端程序 collector_motion.exe。\n\n"
-            "这个程序需要本地编译（约 1 分钟），步骤见 README「第 4 步」：\n"
+            "这个程序需要本地编译（约 1 分钟），步骤见 README「第 3 步」：\n"
             "   set MECHEYE_DIR=C:\\Program Files\\Mech-Eye SDK-2.6.0\n"
             "   cmake -S backend -B backend\\build\n"
             "   cmake --build backend\\build --config Release\n\n"
