@@ -1,0 +1,18 @@
+{
+  "mecheye_dir": "",
+  "collector_exe": "",
+  "extra_path": [],
+  "default_robot1_ip": "192.168.137.101",
+  "default_robot2_ip": "192.168.137.102",
+  "default_camera_ip": "192.168.137.52",
+  "robot_ip_choices": ["192.168.137.101", "192.168.137.102"],
+  "extrinsic_presets": {
+    "机械臂1 原安装": {
+      "arm_role": "robot1",
+      "translation_mm": [-75.5176, 134.432, 58.0317],
+      "quaternion_xyzw": [-0.00600079, -0.00152942, 0.998970, 0.0449471],
+      "calibrated_at": "20261208-172316-322427",
+      "note": "相机光心相对法兰的位姿。换相机、换支架、松动后必须重新标定，直接沿用旧值会得到错误的 camera_poses.csv"
+    }
+  }
+}

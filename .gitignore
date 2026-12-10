@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# 本机配置（含本机 IP 与外参，不入库；模板见 settings.example.json）
+settings.json
+
+# 采集输出与日志
+采集与规划记录/
+logs/
+
+# C++ 后端构建产物
+backend/build/
+backend/out/
+*.exe
+*.obj
+*.pdb
+*.ilk
+CMakeCache.txt
+CMakeFiles/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
